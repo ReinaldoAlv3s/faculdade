@@ -1,0 +1,26 @@
+body{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    background-color:grey;
+    margin:auto;
+}
+h1{
+    font-size: 64px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+a{
+
+    color:aqua;
+    text-decoration:none;
+    
+}
+a:hover{
+    color:darkred;
+    text-decoration:dotted underline;
+}
+.tarefas li{
+    line-height: 1.55;
+    margin-bottom: 10px;
+}
